@@ -1,0 +1,23 @@
+name: spinningup
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.9
+  - pip
+  - numpy
+  - scipy
+  - pandas
+  - matplotlib
+  - seaborn
+  - jupyter
+  - ipython
+  - pytest
+  - pip:
+    - torch
+    - gymnasium  # Modern replacement for gym
+    - gym[classic_control,box2d]  # Classic OpenAI Gym environments
+    - spinningup  # OpenAI Spinning Up package
+    - tensorboard
+    - cloudpickle
+    - mpi4py  # Python bindings for MPI
